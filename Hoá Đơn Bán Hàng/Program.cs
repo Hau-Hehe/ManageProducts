@@ -1,4 +1,6 @@
-namespace Hoá_Đơn_Bán_Hàng
+﻿using Hoá_Đơn_Bán_Hàng;
+
+namespace QuanLyBanHang
 {
     internal static class Program
     {
@@ -11,7 +13,9 @@ namespace Hoá_Đơn_Bán_Hàng
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new HoaDonBanHang());
+            Application.Run(new DangNhap());
+            //Application.Run(new HoaDonBanHang());
+            //Application.Run(new KhachHang());
         }
     }
 }

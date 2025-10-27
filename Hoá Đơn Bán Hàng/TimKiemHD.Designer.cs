@@ -1,4 +1,4 @@
-﻿namespace Hoá_Đơn_Bán_Hàng
+﻿namespace QuanLyBanHang
 {
     partial class TimKiemHD
     {

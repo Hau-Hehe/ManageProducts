@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace Hoá_Đơn_Bán_Hàng
+namespace QuanLyBanHang
 {
     public partial class TimKiemHD : Form
     {

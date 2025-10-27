@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Hoá_Đơn_Bán_Hàng.Properties {
+namespace QuanLyBanHang.Properties {
     using System;
     
     
@@ -57,6 +57,16 @@ namespace Hoá_Đơn_Bán_Hàng.Properties {
             }
             set {
                 resourceCulture = value;
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _1685279753620 {
+            get {
+                object obj = ResourceManager.GetObject("1685279753620", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
             }
         }
     }
